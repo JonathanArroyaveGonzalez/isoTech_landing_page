@@ -1,0 +1,126 @@
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="#inicio">
+      <img src="/isotech-mark.svg" alt="Logo de Isotech" />
+      <span class="brand-copy">
+        <strong>isotech</strong>
+        <small>Custom Software & AI Solutions</small>
+      </span>
+    </a>
+    <ul class="links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#ia">IA</a></li>
+      <li><a href="#casos">Casos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn primary nav-btn" href="#" data-open-chat>Cotizar</a>
+  </div>
+</nav>
+
+<style>
+  .nav {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 60;
+    backdrop-filter: blur(18px);
+    background: rgba(7, 12, 21, 0.72);
+    border-bottom: 1px solid rgba(110, 146, 255, 0.14);
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 5.4rem;
+    gap: 1.2rem;
+  }
+
+  .logo {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .logo img {
+    width: 2.75rem;
+    height: 2.75rem;
+    filter: drop-shadow(0 10px 18px rgba(43, 228, 246, 0.18));
+  }
+
+  .brand-copy {
+    display: grid;
+    gap: 0.05rem;
+  }
+
+  .brand-copy strong {
+    font-family: "Syne", sans-serif;
+    font-size: 1.55rem;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    font-weight: 800;
+  }
+
+  .brand-copy small {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+  }
+
+  .links a {
+    text-decoration: none;
+    color: rgba(224, 231, 255, 0.72);
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: color 0.2s ease, opacity 0.2s ease;
+  }
+
+  .links a:hover {
+    color: var(--text);
+    opacity: 1;
+  }
+
+  .nav-btn {
+    padding: 0.76rem 1.35rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 900px) {
+    .links {
+      display: none;
+    }
+
+    .nav-inner {
+      min-height: 4.9rem;
+    }
+
+    .logo img {
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+
+    .brand-copy strong {
+      font-size: 1.32rem;
+    }
+
+    .brand-copy small {
+      font-size: 0.62rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .nav-btn {
+      display: none;
+    }
+  }
+</style>

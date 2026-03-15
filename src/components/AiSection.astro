@@ -1,0 +1,128 @@
+<section id="ia" class="section alt">
+  <div class="container ai-grid">
+    <div>
+      <div class="kicker">Inteligencia artificial</div>
+      <h2>Aplicamos IA donde realmente reduce carga operativa y acelera respuestas</h2>
+      <p class="lead">
+        Implementamos IA en puntos concretos del negocio para que tu equipo gane
+        tiempo, consistencia y capacidad de atencion.
+      </p>
+      <ul class="bullets">
+        <li>Asistente comercial y soporte 24/7</li>
+        <li>Lectura automatica de facturas y contratos</li>
+        <li>Predicciones de demanda y churn</li>
+        <li>Orquestacion de procesos internos</li>
+      </ul>
+    </div>
+
+    <article class="impact card reveal" style="--delay:0.2s;">
+      <h3>Impacto promedio</h3>
+      <div class="meter"><label>Reduccion de costos</label><span style="--w:72%"></span><em>72%</em></div>
+      <div class="meter"><label>Ahorro de tiempo</label><span style="--w:85%"></span><em>85%</em></div>
+      <div class="meter"><label>Calidad de datos</label><span style="--w:91%"></span><em>91%</em></div>
+      <p class="note">Referencia: proyectos de transformacion digital para equipos de operaciones, servicio y administracion.</p>
+    </article>
+  </div>
+</section>
+
+<style>
+  .ai-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  .bullets {
+    margin-top: 1.2rem;
+    list-style: none;
+    display: grid;
+    gap: 0.7rem;
+  }
+
+  .bullets li {
+    background: rgba(8, 16, 27, 0.72);
+    border: 1px solid rgba(110, 146, 255, 0.16);
+    padding: 0.8rem 0.95rem;
+    border-radius: 12px;
+    position: relative;
+    padding-left: 2.2rem;
+  }
+
+  .bullets li::before {
+    content: "";
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--accent), #8e7cff);
+    position: absolute;
+    left: 0.95rem;
+    top: 1rem;
+    box-shadow: 0 0 16px rgba(43, 228, 246, 0.45);
+  }
+
+  .impact h3 {
+    margin-bottom: 1rem;
+    font-size: 1.15rem;
+  }
+
+  .meter {
+    display: grid;
+    grid-template-columns: 140px 1fr 50px;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .meter label,
+  .meter em {
+    color: var(--muted);
+    font-size: 0.84rem;
+    font-style: normal;
+  }
+
+  .meter span {
+    position: relative;
+    display: block;
+    border-radius: 999px;
+    height: 0.5rem;
+    background: rgba(20, 38, 58, 0.92);
+    overflow: hidden;
+  }
+
+  .meter span::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: var(--w);
+    background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+    border-radius: inherit;
+    animation: grow 1.1s ease forwards;
+  }
+
+  .note {
+    color: var(--muted);
+    margin-top: 1rem;
+    font-size: 0.8rem;
+  }
+
+  @keyframes grow {
+    from {
+      width: 0;
+    }
+
+    to {
+      width: var(--w);
+    }
+  }
+
+  @media (max-width: 900px) {
+    .ai-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .meter {
+      grid-template-columns: 120px 1fr 48px;
+    }
+  }
+</style>

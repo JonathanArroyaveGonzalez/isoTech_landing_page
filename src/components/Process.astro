@@ -1,0 +1,62 @@
+<section id="proceso" class="section">
+  <div class="container">
+    <div class="kicker">Como trabajamos</div>
+    <h2>Un proceso claro para avanzar con menos incertidumbre</h2>
+    <p class="lead">Aterrizamos objetivos, priorizamos impacto y construimos con visibilidad continua.</p>
+
+    <div class="timeline">
+      <article class="step reveal" style="--delay:0.05s;"><span>01</span><div><h3>Diagnostico</h3><p>Entendemos objetivos, usuarios, restricciones y oportunidades prioritarias.</p></div></article>
+      <article class="step reveal" style="--delay:0.1s;"><span>02</span><div><h3>Roadmap</h3><p>Definimos alcance, arquitectura, integraciones y una ruta realista por fases.</p></div></article>
+      <article class="step reveal" style="--delay:0.15s;"><span>03</span><div><h3>Construccion</h3><p>Iteramos rapido con demos, validacion continua y foco en adopcion interna.</p></div></article>
+      <article class="step reveal" style="--delay:0.2s;"><span>04</span><div><h3>Lanzamiento</h3><p>Desplegamos, medimos resultados y dejamos base lista para siguientes mejoras.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .timeline {
+    margin-top: 2.4rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .step {
+    display: flex;
+    gap: 1rem;
+    padding: 1.15rem;
+    align-items: start;
+    border: 1px solid rgba(110, 146, 255, 0.16);
+    border-radius: var(--radius-lg);
+    background: rgba(10, 17, 32, 0.72);
+  }
+
+  .step span {
+    width: 3rem;
+    height: 3rem;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    border: 1px solid rgba(110, 146, 255, 0.22);
+    color: #9fe8ff;
+    font-family: "Syne", sans-serif;
+    font-weight: 700;
+    background: radial-gradient(circle at 30% 30%, rgba(43, 228, 246, 0.16), rgba(122, 60, 255, 0.14));
+    flex: 0 0 auto;
+  }
+
+  .step h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .step p {
+    color: var(--muted);
+  }
+
+  @media (max-width: 900px) {
+    .timeline {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

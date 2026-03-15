@@ -1,0 +1,285 @@
+<section id="inicio" class="hero section">
+  <div class="container hero-grid">
+    <div class="hero-content reveal" style="--delay: 0.1s;">
+      <div class="eyebrow">
+        <span class="kicker">Software a medida + IA empresarial</span>
+        <span class="trust-pill">Entrega clara, escalable y orientada a negocio</span>
+      </div>
+      <h1>
+        Simplificamos tu operación. 
+        <span class="accent">Escalamos tu éxito.</span>
+      </h1>
+      <p class="lead">
+        Isotech disena software, integraciones e iniciativas de IA para empresas
+        que necesitan mas control, menos friccion operativa y mejores decisiones.
+      </p>
+      <div class="actions">
+        <a href="#" class="btn primary" data-open-chat>Hablar con el agente</a>
+        <a href="#servicios" class="btn ghost">Explorar servicios</a>
+      </div>
+      <div class="micro-proof">
+        <span>Discovery + roadmap</span>
+        <span>Desarrollo a medida</span>
+        <span>Automatizacion con IA</span>
+      </div>
+    </div>
+
+    <aside class="hero-panel reveal" style="--delay: 0.25s;">
+      <div class="brand-card">
+        <div class="brand-lockup">
+          <img src="/isotech-mark.svg" alt="Logo de Isotech" />
+          <div>
+            <strong>isotech</strong>
+            <span>Custom Software & AI Solutions</span>
+          </div>
+        </div>
+        <p>
+          Convertimos ideas, procesos manuales y cuellos de botella en productos
+          digitales utiles para equipos comerciales, operativos y directivos.
+        </p>
+      </div>
+
+      <div class="hero-stats">
+        <article class="stat"><strong>50+</strong><span>Implementaciones</span></article>
+        <article class="stat"><strong>98%</strong><span>Retencion de clientes</span></article>
+        <article class="stat"><strong>3.2x</strong><span>ROI promedio</span></article>
+      </div>
+
+      <article class="signal-card">
+        <div class="signal-copy">
+          <small>Enfoque recomendado</small>
+          <h3>Arquitectura pensada para crecer sin rehacer la base</h3>
+        </div>
+        <ul>
+          <li>KPIs definidos desde el inicio</li>
+          <li>Integracion con sistemas actuales</li>
+          <li>UI clara para equipos no tecnicos</li>
+        </ul>
+      </article>
+    </aside>
+  </div>
+</section>
+
+<style>
+  .hero {
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding-top: 7rem;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.92fr);
+    gap: 1.6rem;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: clamp(2.8rem, 6vw, 5.4rem);
+    margin-bottom: 1.15rem;
+    max-width: 12ch;
+  }
+
+  .accent {
+    color: var(--text);
+    background: linear-gradient(135deg, #9fe8ff 0%, #4db6ff 45%, #c89fff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    align-items: center;
+    margin-bottom: 1.2rem;
+  }
+
+  .trust-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: rgba(224, 231, 255, 0.78);
+    font-size: 0.8rem;
+  }
+
+  .actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+  }
+
+  .micro-proof {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .micro-proof span {
+    border-radius: 999px;
+    padding: 0.45rem 0.8rem;
+    background: rgba(15, 24, 40, 0.9);
+    border: 1px solid rgba(110, 146, 255, 0.16);
+    color: var(--muted);
+    font-size: 0.84rem;
+  }
+
+  .hero-panel {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .brand-card,
+  .signal-card {
+    background: linear-gradient(180deg, rgba(18, 26, 44, 0.92), rgba(10, 16, 30, 0.96));
+    border: 1px solid rgba(110, 146, 255, 0.16);
+    border-radius: var(--radius-xl);
+    padding: 1.3rem;
+    box-shadow: 0 24px 54px rgba(0, 0, 0, 0.32);
+  }
+
+  .brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .brand-lockup img {
+    width: 4rem;
+    height: 4rem;
+    flex: 0 0 auto;
+  }
+
+  .brand-lockup strong {
+    display: block;
+    font-family: "Syne", sans-serif;
+    font-size: 2.1rem;
+    line-height: 1;
+    letter-spacing: -0.05em;
+  }
+
+  .brand-lockup span {
+    display: block;
+    margin-top: 0.25rem;
+    color: var(--muted);
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .brand-card p,
+  .signal-card li {
+    color: var(--muted);
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.7rem;
+  }
+
+  .stat {
+    background: rgba(10, 17, 32, 0.88);
+    border: 1px solid rgba(110, 146, 255, 0.16);
+    border-radius: var(--radius-lg);
+    padding: 1.1rem;
+    min-height: 7.5rem;
+  }
+
+  .stat strong {
+    font-family: "Syne", sans-serif;
+    font-size: 2rem;
+    color: #94e9ff;
+    display: block;
+    line-height: 1;
+    margin-bottom: 0.45rem;
+  }
+
+  .stat span {
+    color: var(--muted);
+    font-size: 0.87rem;
+  }
+
+  .signal-card {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .signal-copy small {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.72rem;
+  }
+
+  .signal-copy h3 {
+    margin-top: 0.35rem;
+    font-size: 1.25rem;
+    line-height: 1.1;
+  }
+
+  .signal-card ul {
+    list-style: none;
+    display: grid;
+    gap: 0.7rem;
+  }
+
+  .signal-card li {
+    padding-left: 1.1rem;
+    position: relative;
+  }
+
+  .signal-card li::before {
+    content: "";
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--accent), #8e7cff);
+    position: absolute;
+    left: 0;
+    top: 0.55rem;
+    box-shadow: 0 0 12px rgba(77, 182, 255, 0.6);
+  }
+
+  @media (max-width: 900px) {
+    .hero {
+      min-height: auto;
+      padding-top: 6rem;
+    }
+
+    .hero-grid {
+      grid-template-columns: 1fr;
+      gap: 1.4rem;
+    }
+
+    h1 {
+      max-width: none;
+    }
+
+    .hero-stats {
+      grid-template-columns: 1fr;
+    }
+
+    .stat {
+      min-height: auto;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .brand-lockup {
+      align-items: flex-start;
+    }
+
+    .brand-lockup strong {
+      font-size: 1.7rem;
+    }
+  }
+</style>

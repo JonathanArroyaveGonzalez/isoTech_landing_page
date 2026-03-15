@@ -1,0 +1,74 @@
+<section id="contacto" class="section alt">
+  <div class="container contact">
+    <div class="contact-card reveal">
+      <div class="kicker">Siguiente paso</div>
+      <h2>Conversemos sobre tu proyecto</h2>
+      <p class="lead">
+        Cuentanos tu necesidad y te ayudamos a definir alcance, tiempos y una ruta
+        de implementacion realista.
+      </p>
+      <div class="contact-highlights">
+        <span>Respuesta inicial agil</span>
+        <span>Enfoque consultivo</span>
+        <span>Roadmap accionable</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="#" data-open-chat>Cotizar ahora</a>
+        <a class="btn ghost" href="#" data-open-chat data-chat-mode="agenda">Agendar asesoria</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact {
+    text-align: center;
+  }
+
+  .contact-card {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 2.2rem;
+    border-radius: calc(var(--radius-xl) + 4px);
+    border: 1px solid rgba(110, 146, 255, 0.16);
+    background:
+      radial-gradient(circle at top, rgba(43, 228, 246, 0.1), transparent 40%),
+      linear-gradient(180deg, rgba(15, 24, 40, 0.92), rgba(8, 14, 26, 0.96));
+    box-shadow: 0 24px 54px rgba(0, 0, 0, 0.26);
+  }
+
+  .contact .lead {
+    margin-inline: auto;
+  }
+
+  .contact-highlights {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.3rem;
+  }
+
+  .contact-highlights span {
+    border-radius: 999px;
+    padding: 0.48rem 0.9rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--muted);
+    font-size: 0.82rem;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1.7rem;
+  }
+
+  @media (max-width: 640px) {
+    .contact-card {
+      padding: 1.6rem 1.1rem;
+    }
+  }
+</style>
